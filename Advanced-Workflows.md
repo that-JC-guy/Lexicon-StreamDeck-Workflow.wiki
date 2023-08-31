@@ -1,1 +1,0 @@
-Information for creating advanced workflows that require node configuration and/or coding within Node-RED.
